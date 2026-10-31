@@ -1,0 +1,43 @@
+show{----------------
+show{| boredomquest |
+show{----------------
+comm{ ROOM NAME
+texdat{your room
+comm{ INSTRUCTION
+texdat{9
+comm{ ESTROGEN TAKEN
+texdat{n
+jump{mainloop
+show{boredomquest
+place{mainloop
+place{yourroom
+show{you are in your room
+show{what do you do
+show{1) go to living room
+show{2) sleep
+show{3) pet your cat
+show{4) play a game
+replinput{1= > 
+swhen{1&1=1
+jump{r1p2
+show{you go to the living room
+jump{livingroom
+place{r1p2
+swhen{1&2=1
+jump{r1p3
+show{you sleep a bit
+jump{yourroom
+place{r1p3
+swhen{1&3=1
+jump{r1p3
+swhen{2&n=1
+show{you sleep a bit
+jump{yourroom
+place{r1p3
+place{livingroom
+show{you are in the living room
+show{what do you do
+show{1) go to your room
+show{2) you cant go anywhere else sorry. i dont wanna be working on this shit more
+show{3) scream
+show{4) take estrogen
