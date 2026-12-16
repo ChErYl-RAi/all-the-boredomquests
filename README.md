@@ -2,7 +2,7 @@
 This is a project i am making mainly to fuck around with many programming languages while on stream.
 This is the
 ## list of languages i plan to adapt:
-* C++ ✓
+* C++ ✓          (cleaned up by earring (erin))
 * HTML+js+css ✓
 * Unity ✓
 * Ren'py
